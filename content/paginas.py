@@ -11,7 +11,9 @@ PAGINAS = [
   ("Rechtspraak.nl","""
 <p>Rechtspraak.nl is de website van de Rechtspraak en publiceert uitspraken van rechtbanken, gerechtshoven en de Hoge Raad. Daarnaast staat er uitleg over het verloop van een procedure bij de kantonrechter, de termijnen en de griffierechten. <a href="https://www.rechtspraak.nl" target="_blank" rel="noopener">Rechtspraak.nl</a></p>"""),
   ("Het Juridisch Loket","""
-<p>Het Juridisch Loket geeft kosteloos eerste juridische informatie aan particulieren en werknemers, onder meer over ontslag, loon en vaststellingsovereenkomsten, en verwijst door naar een advocaat of mediator waar dat nodig is. <a href="https://www.juridischloket.nl" target="_blank" rel="noopener">Het Juridisch Loket</a></p>""")
+<p>Het Juridisch Loket geeft kosteloos eerste juridische informatie aan particulieren en werknemers, onder meer over ontslag, loon en vaststellingsovereenkomsten, en verwijst door naar een advocaat of mediator waar dat nodig is. <a href="https://www.juridischloket.nl" target="_blank" rel="noopener">Het Juridisch Loket</a></p>"""),
+  ("Advocaat van Wegen","""
+<p>Advocaat van Wegen behandelt zaken in het ambtenarenrecht. <a href="https://advocaat-vanwegen.nl/advocaat-ambtenarenrecht/" target="_blank" rel="noopener">Advocaat ambtenarenrecht</a></p>""")
  ]
 },
 {
